@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WHeel, find a car that fits</title>
+<meta name="description" content="WHeel is a demo car showroom: filter and compare cars, estimate monthly payments and book a test drive.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23111'/><circle cx='16' cy='16' r='9' fill='none' stroke='%23e3141b' stroke-width='4'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header class="top">
+  <a class="logo" href="#/">WHeel</a>
+  <nav aria-label="Main">
+    <a href="#/cars">Cars</a>
+    <a href="#/saved">Saved <b data-count="saved" hidden></b></a>
+    <a href="#/bookings">Test drives <b data-count="bookings" hidden></b></a>
+  </nav>
+</header>
+<main id="view" tabindex="-1"><noscript><p class="wrap empty">WHeel needs JavaScript to show its cars.</p></noscript></main>
+<aside class="tray" id="tray" aria-label="Cars to compare" hidden></aside>
+<div class="toast" id="toast" role="status"></div>
+<footer>
+  <div class="wrap">
+    <p>WHeel is a portfolio project by Nicholas. It isn't a real dealer, and nothing you enter leaves your browser. Prices and specs are approximate US figures.</p>
+    <a href="../index.html#work">Back to the portfolio</a>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
